@@ -1,0 +1,84 @@
+/* Sistema de temas e UI moderna */
+
+:root { /* valores padrão (Aurora) para evitar FOUC antes do ThemeService */
+  --bg: #0f1221; --panel: #171a2e; --panel-2: #1b2040;
+  --text: #e9ecff; --muted: #aab1d9;
+  --primary: #7c4dff; --primary-2: #ff6ec7;
+  --success: #12d174; --warning: #ffcf4e; --danger: #ff5f5f;
+  --bg-grad1: #2a1f6b; --bg-grad2: #3b0f4e;
+  --shadow: rgba(0,0,0,0.35); --radius: 14px;
+}
+
+.theme-aurora {
+  --bg: #0f1221; --panel: #171a2e; --panel-2: #1b2040;
+  --text: #e9ecff; --muted: #aab1d9; --primary: #7c4dff; --primary-2: #ff6ec7;
+  --success: #12d174; --warning: #ffcf4e; --danger: #ff5f5f; --bg-grad1: #2a1f6b; --bg-grad2: #3b0f4e;
+}
+.theme-minimal-light {
+  --bg: #f7f8fb; --panel: #ffffff; --panel-2: #f3f5fb; --text: #20243a; --muted: #5a627a;
+  --primary: #4f46e5; --primary-2: #06b6d4; --success: #10b981; --warning: #f59e0b; --danger: #ef4444;
+  --bg-grad1: #e9ecff; --bg-grad2: #f5e9ff;
+}
+.theme-dark-pro {
+  --bg: #0b0f17; --panel: #0f1522; --panel-2: #131a2b; --text: #e6e8ef; --muted: #9aa3b2;
+  --primary: #00d1ff; --primary-2: #7c4dff; --success: #00e38a; --warning: #ffd166; --danger: #ff6b6b;
+  --bg-grad1: #1a2742; --bg-grad2: #1f0f3b;
+}
+.theme-sunrise {
+  --bg: #1a1325; --panel: #211833; --panel-2: #291c3f; --text: #ffeefb; --muted: #d2bfd0;
+  --primary: #ff7e5f; --primary-2: #feb47b; --success: #2ee59d; --warning: #ffd36b; --danger: #ff6f91;
+  --bg-grad1: #55286f; --bg-grad2: #401a4c;
+}
+.theme-contrast {
+  --bg: #000000; --panel: #0b0b0b; --panel-2: #141414; --text: #ffffff; --muted: #cccccc;
+  --primary: #00ffd1; --primary-2: #ffa800; --success: #00ff6a; --warning: #ffd000; --danger: #ff0033;
+  --bg-grad1: #141414; --bg-grad2: #0a0a0a;
+}
+
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial;
+  background: radial-gradient(1200px 800px at 20% -10%, var(--bg-grad1) 0%, transparent 70%),
+              radial-gradient(1000px 700px at 100% 0%, var(--bg-grad2) 0%, transparent 70%),
+              var(--bg);
+  color: var(--text);
+}
+
+.app-header { padding: 16px; }
+.header-bar { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.brand { display:flex; align-items:center; gap:12px; }
+.brand .logo { font-size: 28px; }
+.brand h1 { margin:0; font-size: 24px; letter-spacing:.3px; background: linear-gradient(90deg, var(--primary), var(--primary-2)); -webkit-background-clip:text; background-clip:text; color:transparent; }
+.tagline { margin: 6px 2px 0; color: var(--muted); }
+
+.container { max-width: 1180px; margin: 0 auto; padding: 10px 16px 80px; }
+.panel {
+  background: linear-gradient(180deg, var(--panel), var(--panel-2));
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: var(--radius);
+  box-shadow: 0 10px 30px var(--shadow);
+  padding: 18px; margin-top: 16px;
+}
+.panel-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+
+.btn { border: none; border-radius: 12px; padding: 12px 16px; font-weight: 600; cursor: pointer; color: #0e0f18; }
+.btn.primary { background: linear-gradient(90deg, var(--primary), var(--primary-2)); color: white; }
+.btn.success { background: linear-gradient(90deg, var(--success), #7cffa3); color: #0e0f18; }
+.btn.ghost { background: transparent; color: var(--muted); border: 1px dashed rgba(255,255,255,0.2); }
+.btn:disabled { opacity:.6; cursor:not-allowed; }
+
+.badge { display: inline-flex; align-items: center; gap: 6px; padding: 4px 8px; border-radius: 999px; font-size: 12px; color: #101326; }
+.badge.cat { background: linear-gradient(90deg, var(--warning), #ff9d6b); }
+.badge.price { background: linear-gradient(90deg, #94f8a8, #42d27c); color: #092012; }
+.badge.time { background: linear-gradient(90deg, #9db2ff, #a57dff); color: #0f1230; }
+
+.compare-table { width: 100%; border-collapse: collapse; min-width: 600px; }
+.compare-table th, .compare-table td { border-bottom: 1px solid rgba(255,255,255,0.08); padding: 10px 12px; text-align: left; }
+.compare-table thead th { position: sticky; top: 0; background: rgba(0,0,0,0.15); z-index: 1; }
+.attr-cell { border-radius: 10px; color: #0f1221; font-weight: 700; }
+.attr-meta { color: var(--muted); font-size: 12px; }
+
+/* Utilidades */
+.product-list { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:14px; margin-top:10px; }
+

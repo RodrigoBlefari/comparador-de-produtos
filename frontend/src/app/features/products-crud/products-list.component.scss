@@ -1,0 +1,15 @@
+.crud {
+  &__header { display:flex; align-items:center; justify-content:space-between; margin-bottom: 1rem; }
+  &__title { margin:0; }
+  &__table { border:1px solid rgba(0,0,0,0.1); border-radius: 10px; overflow:hidden; }
+  &__row { display:grid; grid-template-columns: 2fr 1fr 1fr auto; gap: .5rem; padding: .75rem 1rem; align-items:center; }
+  &__row--head { background: rgba(0,0,0,0.05); font-weight: 600; }
+  &__cell--actions { display:flex; gap:.5rem; justify-content:flex-end; }
+  &__empty { opacity: .7; padding: 1rem; }
+}
+
+.btn { padding: .4rem .75rem; border: 1px solid transparent; border-radius: 6px; cursor: pointer; text-decoration:none; }
+.btn--primary { background: #4c6ef5; color:#fff; }
+.btn--danger { background: #e03131; color:#fff; }
+.btn--ghost { background: transparent; border-color: rgba(0,0,0,0.2); }
+

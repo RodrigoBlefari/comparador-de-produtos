@@ -1,0 +1,15 @@
+.form {
+  max-width: 720px;
+  &__header { margin-bottom: 1rem; }
+  &__title { margin: 0; }
+  &__row { display:flex; flex-direction:column; gap:.25rem; margin-bottom: .75rem; }
+  &__label { font-weight: 600; }
+  &__input, &__textarea { padding: .6rem .7rem; border: 1px solid rgba(0,0,0,0.2); border-radius: 8px; background: transparent; color: inherit; }
+  &__error { color: #e03131; font-size: .85rem; }
+  &__actions { display:flex; gap:.5rem; margin-top: 1rem; }
+}
+
+.btn { padding: .5rem .9rem; border: 1px solid transparent; border-radius: 8px; cursor: pointer; }
+.btn--primary { background:#2f9e44; color:#fff; }
+.btn--ghost { background: transparent; border-color: rgba(0,0,0,0.2); }
+
